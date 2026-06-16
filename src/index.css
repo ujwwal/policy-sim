@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", "Georgia", ui-serif, Cambria, serif;
+  --font-display: var(--font-serif);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones Color Overlays */
+  --color-slate-50: #F9F8F4;      /* Straw/Cream main bg */
+  --color-slate-100: #F2EDE4;     /* Warm secondary bg / input fields */
+  --color-slate-200: #DCD9D0;     /* Muted border sand */
+  --color-slate-300: #A5A296;     /* Disabled state text */
+  --color-slate-400: #7A786F;     /* Secondary helper text */
+  --color-slate-500: #5A5A40;     /* Primary classic olive */
+  --color-slate-700: #3E3E2E;     /* Earthy dark heading charcoal */
+  --color-slate-800: #2C2C2C;     /* Very dark charcoal accents */
+  --color-slate-900: #1C1C13;     /* Black-olive deep header/footer bg */
+
+  --color-indigo-50: #F2EDE4;
+  --color-indigo-100: #DCD9D0;
+  --color-indigo-150: #C7C3B7;
+  --color-indigo-600: #5A5A40;     /* Primary Olive */
+  --color-indigo-700: #3E3E2E;
+  --color-indigo-900: #1C1C13;
+  --color-indigo-950: #15150E;
+
+  --color-emerald-50: #D4EDDA;    /* Safe light green */
+  --color-emerald-600: #81B29A;   /* stabilizing Sage Green */
+  --color-emerald-700: #155724;   /* Deep text forest */
+
+  --color-amber-400: #F2CC8F;    /* Soft warm mustard yellow */
+  --color-amber-500: #E07A5F;    /* Terracotta Red */
+  
+  --color-red-50: #F8D7DA;       /* Light alert pink */
+  --color-red-550: #E07A5F;      /* Alert terracotta */
+  --color-red-600: #E07A5F;
+  --color-red-750: #721C24;      /* Deficit warning text */
+}
+
+/* Custom fade transitions and subtle scroll styling to enhance paper-like feel */
+body {
+  background-color: var(--color-slate-50);
+  color: var(--color-slate-800);
+}
+
